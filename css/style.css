@@ -5,3 +5,7 @@
 
 /* Bilingual English-first presentation */
 .hi-line{display:block;font-family:"Noto Sans Devanagari","DM Sans",sans-serif;font-size:.68em;font-weight:600;line-height:1.55;letter-spacing:0;color:inherit;margin-top:5px}.hi-inline{display:block;font-family:"Noto Sans Devanagari",sans-serif;font-size:.86em;font-weight:500;line-height:1.55;letter-spacing:0;margin-top:2px}.eyebrow .hi-line{font-size:9px;letter-spacing:0;margin-top:2px}.button .hi-line{font-size:10px;margin-top:1px}.brand small .hi-line{font-size:9px}.hero h1 .hi-line{font-size:clamp(20px,2.2vw,29px);color:var(--navy);margin-top:9px}.hero-lead .hi-line{font-size:13px}.section-heading h2 .hi-line,.whatsapp-band h2 .hi-line,.content-hero h1 .hi-line{font-size:.62em;letter-spacing:0}.field-label .hi-line{font-size:11px}.step-label .hi-line{font-size:9px}.service-card-copy small .hi-line{font-size:10px}.how-card h3 .hi-line{font-size:12px}.how-card p .hi-line{font-size:11px}.booking-hint .hi-line,.tier-note .hi-line{font-size:11px}.content-body h2 .hi-line{font-size:14px}.status-card h1 .hi-line{font-size:19px}.status-card p .hi-line{font-size:12px}.notice .hi-line{font-size:10px}
+
+/* Direct call and WhatsApp help actions */
+.help-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.button-call{background:#f6b344;color:#12315b;white-space:nowrap}.button-call:hover{background:#ffc15d;transform:translateY(-2px)}.button-call .hi-line{color:#12315b}
+@media(max-width:540px){.help-actions{width:100%;margin-top:4px}.help-actions .button{flex:1;min-width:180px}}
