@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Find hourly and daily labour and house-help services with KaamHetu.">
+  <meta name="theme-color" content="#12315b">
+  <title>KaamHetu | Work and help, when you need it</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="KaamHetu home"><span class="brand-mark">K</span><span>kaam<span class="brand-accent">hetu</span><small>Work and help, when you need it</small></span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#services">Services</a><a href="#how-it-works">How it works</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+    </nav>
+    <a class="button button-outline header-cta" href="https://wa.me/918210779362?text=Hello%20KaamHetu%2C%20I%20need%20help%20with%20a%20booking." target="_blank" rel="noopener">WhatsApp us</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> LOCAL HELP. SIMPLE BOOKING.</div>
+        <h1>Good work starts<br>with the <em>right help.</em></h1>
+        <p class="hero-lead">Find labour and house-help services for the time you need them. Choose your city, select a service and continue securely to payment.</p>
+        <a class="button button-primary" href="#book">Book a service <span aria-hidden="true">→</span></a>
+        <div class="hero-proof"><span class="proof-stars">★★★★★</span><span>Simple • Convenient • Local</span></div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of a home and tools">
+        <div class="sun-disc"></div>
+        <div class="art-card art-card-top"><span class="art-icon">⌂</span><span><b>Help at home</b><small>Hourly or daily</small></span></div>
+        <div class="art-house"><div class="roof"></div><div class="house-body"><div class="window"></div><div class="door"></div></div><div class="plant plant-one"></div><div class="plant plant-two"></div></div>
+        <div class="art-card art-card-bottom"><span class="art-icon">⚒</span><span><b>Work made easier</b><small>Choose what you need</small></span></div>
+        <span class="art-spark spark-one">✳</span><span class="art-spark spark-two">✦</span>
+      </div>
+    </section>
+
+    <section class="booking-section section-wrap" id="book">
+      <div class="section-heading">
+        <div><div class="eyebrow">START YOUR BOOKING</div><h2>What do you need today?</h2></div>
+        <p>Choose a location first. We'll show the services available for that city.</p>
+      </div>
+      <div class="booking-panel">
+        <div class="step-label"><span>01</span> SELECT YOUR CITY</div>
+        <label class="field-label" for="city-select">Where do you need the service?</label>
+        <select id="city-select" class="select-control"><option value="">Choose your city or town</option></select>
+        <div id="tier-note" class="tier-note" aria-live="polite">Your location helps us direct you to the correct service booking form.</div>
+        <div class="step-label service-step"><span>02</span> CHOOSE A SERVICE</div>
+        <div class="service-options" id="service-options">
+          <button class="service-card" type="button" data-service="labour" disabled>
+            <span class="service-illustration labour-illustration">⚒</span><span class="service-card-copy"><b>Labour</b><small>Help with work and tasks</small></span><span class="service-arrow">↗</span>
+          </button>
+          <button class="service-card" type="button" data-service="househelp" disabled>
+            <span class="service-illustration home-illustration">⌂</span><span class="service-card-copy"><b>House Help</b><small>Everyday help around the home</small></span><span class="service-arrow">↗</span>
+          </button>
+        </div>
+        <p class="booking-hint" id="booking-hint" aria-live="polite">Select a city to continue.</p>
+      </div>
+    </section>
+
+    <section class="how-section section-wrap" id="how-it-works">
+      <div class="section-heading"><div><div class="eyebrow">A SIMPLE WAY TO GET STARTED</div><h2>Booking in three steps</h2></div></div>
+      <div class="how-grid">
+        <article class="how-card"><span class="how-number">01</span><div class="how-icon">⌖</div><h3>Choose your city</h3><p>Select the city or town where you need help. The site maps it to its configured service tier.</p></article>
+        <article class="how-card"><span class="how-number">02</span><div class="how-icon">✦</div><h3>Pick a service</h3><p>Choose Labour or House Help. Select hourly or daily options in the relevant Cashfree form.</p></article>
+        <article class="how-card"><span class="how-number">03</span><div class="how-icon">✓</div><h3>Continue to payment</h3><p>Review the details and complete payment through the Cashfree-hosted form.</p></article>
+      </div>
+    </section>
+
+    <section class="whatsapp-band">
+      <div class="whatsapp-symbol">◔</div><div><div class="eyebrow">PREFER TO CHAT?</div><h2>Book with a little help on WhatsApp.</h2><p>Tell us your city and what you need. Our team can help you with the next steps.</p></div>
+      <a class="button button-light" id="whatsapp-main" href="https://wa.me/918210779362" target="_blank" rel="noopener">Chat on WhatsApp <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="./"><span class="brand-mark">K</span><span>kaam<span class="brand-accent">hetu</span><small>Work and help, when you need it</small></span></a><p>© <span id="year"></span> KaamHetu. All rights reserved.</p><div><a href="about.html">About</a><a href="contact.html">Contact</a><a href="README.md">Setup guide</a></div></footer>
+  <a class="floating-wa" id="floating-wa" href="https://wa.me/918210779362?text=Hello%20KaamHetu%2C%20I%20would%20like%20to%20enquire%20about%20a%20service." target="_blank" rel="noopener" aria-label="Chat with KaamHetu on WhatsApp">◔</a>
+  <script src="js/config.js"></script><script src="js/app.js"></script>
+</body>
+</html>
