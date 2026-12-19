@@ -83,3 +83,14 @@ The site uses click-to-chat links to `https://wa.me/918210779362`. The customer 
 - [ ] Add a secure payment verification service if verified paid status is required.
 - [ ] Test on a phone and desktop.
 - [ ] Confirm your business contact, policies, service coverage and customer support process.
+
+
+## Branding and search previews
+The site includes `favicon.svg` for browser tabs and app shortcuts, plus page metadata for search snippets and social link previews. Update each page's title and description if its content changes.
+
+
+## Legal pages / कानूनी पेज
+
+The site includes bilingual draft pages: `privacy-policy.html`, `terms-and-conditions.html`, and `refund-policy.html`. These are general templates, not legal advice. Before launch, complete the legal operator/business identity, grievance contact details, exact cancellation cut-offs, refund eligibility, deductions and response timelines. Ensure the wording matches the actual service model and Cashfree configuration.
+
+वेबसाइट में गोपनीयता नीति, नियम व शर्तें और रिफंड नीति के द्विभाषी प्रारूप शामिल हैं। ये कानूनी सलाह नहीं हैं। लॉन्च से पहले व्यवसाय/कानूनी संचालक की पहचान, शिकायत संपर्क, रद्दीकरण समय-सीमा, रिफंड पात्रता, कटौतियाँ और जवाब देने की अवधि पूरी करें।
