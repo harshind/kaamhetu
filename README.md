@@ -4,12 +4,15 @@ A responsive static website for hourly and daily labour and house-help service e
 
 ## What's included
 
+**Customer-facing language / ग्राहक भाषा:** English appears first, with Hindi directly below it across the homepage, navigation, service selection, booking guidance, WhatsApp prompts, About, Contact and payment return pages. There is no language toggle.
+
 - City-first booking journey.
 - Labour and House Help service selection.
 - Four city tiers and eight Cashfree form slots (one per tier + service).
 - WhatsApp click-to-chat integration: **+91 82107 79362**.
 - Payment return pages: `payment-success.html` and `payment-failure.html`.
 - Responsive styling and editable city configuration.
+- Bilingual customer-facing content: English first, Hindi directly underneath throughout the website.
 
 ## Important: configure Cashfree before launch
 
