@@ -94,3 +94,7 @@ The site includes `favicon.svg` for browser tabs and app shortcuts, plus page me
 The site includes bilingual draft pages: `privacy-policy.html`, `terms-and-conditions.html`, and `refund-policy.html`. These are general templates, not legal advice. Before launch, complete the legal operator/business identity, grievance contact details, exact cancellation cut-offs, refund eligibility, deductions and response timelines. Ensure the wording matches the actual service model and Cashfree configuration.
 
 वेबसाइट में गोपनीयता नीति, नियम व शर्तें और रिफंड नीति के द्विभाषी प्रारूप शामिल हैं। ये कानूनी सलाह नहीं हैं। लॉन्च से पहले व्यवसाय/कानूनी संचालक की पहचान, शिकायत संपर्क, रद्दीकरण समय-सीमा, रिफंड पात्रता, कटौतियाँ और जवाब देने की अवधि पूरी करें।
+
+
+### Direct phone support
+The homepage help section and Contact page include a direct call link (`tel:+918210779362`) alongside WhatsApp. On supported phones, tapping it opens the phone dialler.
