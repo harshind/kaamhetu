@@ -4,9 +4,9 @@
 window.KAAMHETU_CONFIG = {
   whatsappNumber: "918210779362",
   cashfreeForms: {
-    tier1: { labour: "https://REPLACE-WITH-CASHFREE-TIER1-LABOUR-FORM", househelp: "https://REPLACE-WITH-CASHFREE-TIER1-HOUSEHELP-FORM" },
-    tier2: { labour: "https://REPLACE-WITH-CASHFREE-TIER2-LABOUR-FORM", househelp: "https://REPLACE-WITH-CASHFREE-TIER2-HOUSEHELP-FORM" },
-    tier3: { labour: "https://REPLACE-WITH-CASHFREE-TIER3-LABOUR-FORM", househelp: "https://REPLACE-WITH-CASHFREE-TIER3-HOUSEHELP-FORM" },
-    tier4: { labour: "https://REPLACE-WITH-CASHFREE-TIER4-LABOUR-FORM", househelp: "https://REPLACE-WITH-CASHFREE-TIER4-HOUSEHELP-FORM" }
+    tier1: { labour: "https://payments.cashfree.com/forms?code=50-HKF", househelp: "https://payments.cashfree.com/forms?code=60-HK" },
+    tier2: { labour: "https://payments.cashfree.com/forms?code=40-HK", househelp: "https://payments.cashfree.com/forms?code=70-HK" },
+    tier3: { labour: "https://payments.cashfree.com/forms?code=30-HK", househelp: "https://payments.cashfree.com/forms?code=80-HK" },
+    tier4: { labour: "https://payments.cashfree.com/forms?code=1LD-hK", househelp: "https://payments.cashfree.com/forms?code=hK-HK" }
   }
 };
